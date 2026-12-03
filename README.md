@@ -1,5 +1,5 @@
 # `frozen typed format`
-[`Full specification`](./docs/full_spec.md)  
+[`Format specification`](./docs/spec.md)  
 
 ---
 
