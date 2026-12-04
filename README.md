@@ -1,5 +1,5 @@
 # `frozen typed format`
-[`Format specification`](./docs/spec.md)  
+[`Format sample`](./docs/sample.md)  
 
 ---
 
