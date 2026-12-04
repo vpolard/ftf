@@ -1,4 +1,4 @@
-# `frozen typed format`
+# `minimal typed format`
 [`Format sample`](./docs/sample.md)  
 
 ---
